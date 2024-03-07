@@ -12,7 +12,7 @@
   1. Simply visit [xgentuso.github.io](http://xgentuso.github.io)
 
 - *_Usage_*
-  1. Feel free to reach out to me through [X](https://twitter.com/RyanxCodes) 
+  1. Feel free to reach out to me through [X](https://twitter.com/xGentuso) 
 
 - *_Contributing_*
   1. Looking to collaborate on open-source projects.
