@@ -1,7 +1,7 @@
 # Gentuso's *Wiki* Page
 
 - *_My Hosted Website_*
-  - My online portfolio for xGentuso (hosted via [GitHub](http://xgentuso.github.io))
+  1. My online portfolio for xGentuso (hosted via [GitHub](http://xgentuso.github.io))
 
 - *_Table of Contents_*
   1. Homepage
@@ -9,16 +9,16 @@
   3. Social Media
 
 - *_Installation_*
-  - Simply visit [xgentuso.github.io](http://xgentuso.github.io)
+  1. Simply visit [xgentuso.github.io](http://xgentuso.github.io)
 
 - *_Usage_*
-  - Feel free to reach out to me through [X](https://twitter.com/RyanxCodes) 
+  1. Feel free to reach out to me through [X](https://twitter.com/RyanxCodes) 
 
 - *_Contributing_*
   1. Looking to collaborate on open-source projects.
 
 - *_Credits_* 
-  - [xGentuso GitHub Profile](https://github.com/xGentuso) 
+  1. [xGentuso GitHub Profile](https://github.com/xGentuso) 
 
 - *_License_*
-  - MIT Licensed [here](https://mit-license.org/)
+  1. MIT Licensed [here](https://mit-license.org/)
