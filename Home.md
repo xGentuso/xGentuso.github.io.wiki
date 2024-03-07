@@ -11,14 +11,14 @@
 - *_Installation_*
   - Simply visit [xgentuso.github.io](http://xgentuso.github.io)
 
-- Usage
+- *_Usage_*
   - Feel free to reach out to me through [X](https://twitter.com/RyanxCodes) 
 
-- Contributing
+- *_Contributing_*
   1. Looking to collaborate on open-source projects.
 
-- Credits 
+- *_Credits_* 
   - [xGentuso GitHub Profile](https://github.com/xGentuso) 
 
-- License
+- *_License_*
   - MIT Licensed [here](https://mit-license.org/)
